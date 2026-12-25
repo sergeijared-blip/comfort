@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Baby</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fff9dc;
+            font-family: Georgia, serif;
+            color: #665b38;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            padding: 25px;
+        }
+
+        .intro {
+            text-align: center;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .intro h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #887744;
+        }
+
+        .intro p {
+            font-size: 15px;
+            margin-bottom: 30px;
+            color: #998b5e;
+        }
+
+        .open-btn {
+            border: none;
+            background: #e8d99b;
+            color: #65572e;
+            padding: 14px 35px;
+            border-radius: 30px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.4s;
+            font-family: Georgia, serif;
+        }
+
+        .open-btn:hover {
+            background: #ddca7f;
+            transform: translateY(-5px);
+        }
+
+        .letter-container {
+            display: none;
+            width: 100%;
+            max-width: 750px;
+            animation: letterAppear 1.5s ease forwards;
+        }
+
+        .letter {
+            background: #fffdf2;
+            padding: 45px;
+            border-radius: 20px;
+            border: 1px solid #eee3b9;
+            box-shadow: 0 10px 35px rgba(130, 110, 50, 0.12);
+        }
+
+        .letter h2 {
+            text-align: center;
+            color: #887744;
+            font-size: 27px;
+            margin-bottom: 30px;
+        }
+
+        .message {
+            font-size: 15px;
+            line-height: 2;
+            text-align: justify;
+            color: #716747;
+        }
+
+        .message p {
+            margin-bottom: 22px;
+            opacity: 0;
+            animation: fadeParagraph 1.8s ease forwards;
+        }
+
+        .message p:nth-child(1) {
+            animation-delay: 0.5s;
+        }
+
+        .message p:nth-child(2) {
+            animation-delay: 2s;
+        }
+
+        .music-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #e8d99b;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 30px;
+            color: #65572e;
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes letterAppear {
+            from {
+                opacity: 0;
+                transform: translateY(40px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes fadeParagraph {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .letter {
+                padding: 28px 22px;
+            }
+
+            .letter h2 {
+                font-size: 23px;
+            }
+
+            .message {
+                font-size: 14px;
+                line-height: 1.9;
+            }
+
+            .intro h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="intro" id="intro">
+        <h1>Helloooo, baby!!</h1>
+
+        <p>I have a little message for you.</p>
+
+        <button class="open-btn" onclick="openLetter()">
+            Open your letter
+        </button>
+    </div>
+
+    <div class="letter-container" id="letter">
+
+        <div class="letter">
+
+            <h2>For My Baby</h2>
+
+            <div class="message">
+
+                <p>
+                    Helloooo, baby!! I know you've been going through a lot lately,
+                    and I know na hindi talaga madali yung mga bagay na hinaharap
+                    mo ngayon. I just want you to know na lagi kitang ipagpe-pray,
+                    okay? Hehehe. I genuinely hope and pray na sana maging better
+                    na ang lahat for you, na dumating na yung time na hindi mo na
+                    kailangang mag-worry nang sobra and you can finally breathe
+                    without feeling like everything is weighing you down. I know
+                    life can be really unfair sometimes, and there are days na
+                    parang sunod-sunod na lang yung problems, but please don't lose
+                    hope, baby. Things won't always be this difficult, and I
+                    believe na darating din yung araw na magiging okay ang lahat.
+                    Huwag mong masyadong i-pressure yung sarili mo, ha? You don't
+                    have to figure everything out agad-agad. Take your time, rest
+                    when you need to, and allow yourself to feel whatever you're
+                    feeling. I'm really proud of you for still trying despite
+                    everything you're going through.
+                </p>
+
+                <p>
+                    And baby, please know na nandito lang ako palagi, yeah? You
+                    can always run to me whenever things get too overwhelming.
+                    Kahit mag-rant ka pa nang paulit-ulit, magkwento about your
+                    day, or sabihin mo lang na pagod ka na, I'll gladly listen
+                    to you. You don't have to pretend na okay ka when you're
+                    not, because you can always be yourself around me. I want
+                    you to feel na you have someone who genuinely cares about
+                    you and someone na hindi ka iiwan just because things aren't
+                    going well. I'll support you in every way I can, and I'll
+                    always be one of the people cheering for you, even during
+                    the days na ikaw mismo nahihirapan nang maniwala sa sarili
+                    mo. Please remember na hindi ka nag-iisa sa lahat ng 'to,
+                    baby. We'll take things slowly, one step at a time, okay?
+                    I'm always rooting for you, and I hope life becomes gentler
+                    with you soon. You deserve good things, my love. I love you
+                    so muchhhh!!
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+    <audio id="backgroundMusic" loop>
+        <source src="ill-be.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" id="musicButton" onclick="toggleMusic()">
+        Play Music
+    </button>
+
+    <script>
+
+        function openLetter() {
+
+            document.getElementById("intro").style.display = "none";
+
+            document.getElementById("letter").style.display = "block";
+
+            const music = document.getElementById("backgroundMusic");
+
+            music.play().catch(() => {
+                console.log("Press the music button to start playing.");
+            });
+
+            document.getElementById("musicButton").innerHTML = "Pause Music";
+        }
+
+        function toggleMusic() {
+
+            const music = document.getElementById("backgroundMusic");
+
+            const button = document.getElementById("musicButton");
+
+            if (music.paused) {
+                music.play();
+                button.innerHTML = "Pause Music";
+            } else {
+                music.pause();
+                button.innerHTML = "Play Music";
+            }
+        }
+
+    </script>
+
+</body>
+</html>
